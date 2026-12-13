@@ -1,4 +1,4 @@
-Juego de Piedra, Papel o Tijera
+**Juego de Piedra, Papel o Tijera**
 
 **Proyecto Integrador: El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas**
 Asignatura: Lógica de Programación 1-SOF-1A — Universidad Internacional del Ecuador (UIDE)
