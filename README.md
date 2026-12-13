@@ -14,11 +14,17 @@ Joel Isaías Auad Sánchez
 Automatizar el juego de Piedra, Papel o Tijera para dos jugadores en consola. El programa valida las jugadas, decide quién gana cada ronda y lleva el marcador, de modo que el resultado sea justo y no dependa de un árbitro humano.
 
 **Descripción de funcionalidades**
+
 *Menú de opciones*: cada jugador elige 1 (Piedra), 2 (Papel) o 3 (Tijera).
+
 *Validación de entradas*: si un jugador ingresa un número fuera del rango 1 a 3, se muestra un mensaje de error y se le vuelve a pedir su opción (bucle while).
+
 *Determinación del ganador*: se compara la jugada de ambos con condicionales (if / else) y se informa si hay empate o qué usuario ganó.
+
 *Marcador*: se acumulan los puntos de cada usuario y se muestran al terminar cada ronda.
+
 *Juego repetido*: al final de cada ronda se pregunta si desean jugar otra (1 = Sí, 2 = No).
+
 *Marcador final*: al terminar, se muestra el puntaje total de ambos usuarios.
 
 **Entorno de desarrollo**
